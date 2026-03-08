@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Jade</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+font-family:Arial;
+background: radial-gradient(circle at center,#1b1b2f,#000);
+overflow:hidden;
+color:white;
+}
+
+/* glowing anime title /
+
+h1{
+font-size:65px;
+text-align:center;
+color:#ff5e7e;
+text-shadow:
+0 0 10px #ff5e7e,
+0 0 20px #ff5e7e,
+0 0 40px #ff1f4c;
+animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow{
+from{transform:scale(1);}
+to{transform:scale(1.05);}
+}
+
+.message{
+max-width:600px;
+text-align:center;
+font-size:22px;
+line-height:1.6;
+}
+
+/ balloons /
+
+.balloon{
+position:absolute;
+bottom:-150px;
+width:60px;
+height:80px;
+border-radius:50%;
+background:#ff4d6d;
+animation:float 10s linear infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0);}
+100%{transform:translateY(-120vh);}
+}
+
+/ confetti /
+
+.confetti{
+position:absolute;
+width:8px;
+height:8px;
+background:white;
+top:-10px;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+0%{transform:translateY(0) rotate(0deg);}
+100%{transform:translateY(110vh) rotate(360deg);}
+}
+
+/ button /
+
+button{
+margin-top:30px;
+padding:15px 30px;
+font-size:18px;
+border:none;
+border-radius:10px;
+background:#ff5e7e;
+color:white;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+#surprise{
+margin-top:20px;
+font-size:24px;
+opacity:0;
+transition:1s;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Happy Birthday Jade 🎂</h1>
+
+<div class="message">
+<p>
+To the most amazing red-headed anime queen ❤️
+</p>
+
+<p>
+Today is all about you Jade Dunning.
+A girl who could binge <b>Jujutsu Kaisen</b>,
+laugh through <b>Adventure Time</b>,
+and still hunt beasts in <b>Bloodborne</b> like a legend.
+</p>
+
+<p>
+The world is honestly brighter with you in it.
+I hope today feels like the main character episode
+of your own anime story.
+</p>
+</div>
+
+<button onclick="reveal()">Open Your Birthday Surprise 🎁</button>
+
+<div id="surprise">
+You're my favorite adventure.  
+Happy Birthday Jade 💖
+</div>
+
+<script>
+
+/ balloons */
+
+for(let i=0;i<15;i++){
+let balloon=document.createElement("div")
+balloon.className="balloon"
+balloon.style.left=Math.random()*100+"vw"
+balloon.style.background="hsl("+Math.random()*360+",70%,60%)"
+balloon.style.animationDuration=(6+Math.random()6)+"s"
+document.body.appendChild(balloon)
+}
+
+/ confetti */
+
+for(let i=0;i<120;i++){
+let confetti=document.createElement("div")
+confetti.className="confetti"
+confetti.style.left=Math.random()*100+"vw"
+confetti.style.animationDuration=(3+Math.random()*5)+"s"
+document.body.appendChild(confetti)
+}
+
+function reveal(){
+document.getElementById("surprise").style.opacity=1
+}
+
+</script>
+
+</body>
+</html>
